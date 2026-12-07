@@ -2,6 +2,7 @@
 
 [![Trading Engine CI](https://github.com/salainiyo/public-trading-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/salainiyo/public-trading-engine)
 [![Cooperative CI](https://github.com/salainiyo/cooperative-system-management/actions/workflows/backend-ci.yml/badge.svg)](https://github.com/salainiyo/cooperative-system-management)
+[![Research Pipeline CI](https://github.com/salainiyo/xauusd-research-pipeline/actions/workflows/ci.yml/badge.svg)](https://github.com/salainiyo/xauusd-research-pipeline)
 
 ## Currently
 
